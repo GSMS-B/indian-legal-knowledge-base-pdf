@@ -40,19 +40,22 @@ task_categories:
 
 <div align="center">
 
-# 📜 Indian Legal Knowledge Base (v3.0)
-### Official Source Publications from Gazette of India & India Code (96 Primary Enactments)
+# 📜 Indian Legal Knowledge Base (v3.2.0)
+### Official Source Publications from Gazette of India & India Code (149 Source PDFs | 104.44 MiB)
 
 <p align="center">
-  <b>The authoritative open-access collection of 96 official Gazette of India and India Code primary legislative source PDF publications — encompassing the 2026 Constitution of India, 2023 Criminal Sanhitas (BNS, BNSS, BSA), direct taxation, corporate and securities laws, labor codes, telecommunications, and 13 major legal domains.</b>
+  <b>The authoritative open-access collection of 149 Indian legislative source PDF publications (146 official Gazette of India / India Code PDFs + 3 publicly available consolidated web PDFs for repealed colonial criminal codes) — encompassing the 2026 Constitution of India, 2023 Criminal Sanhitas (BNS, BNSS, BSA), direct taxation, corporate and securities laws, labor codes, telecommunications, and 13 major legal domains.</b>
 </p>
 
 <!-- Shields / Badges -->
-[![Corpus Size](https://img.shields.io/badge/Corpus%20Size-96%20Official%20Source%20PDFs-emerald.svg?style=for-the-badge&logo=adobeacrobatreader)](https://huggingface.co/datasets/GSMS-B/indian-legal-knowledge-base-pdf)
+[![Corpus Size](https://img.shields.io/badge/Corpus%20Size-149%20Source%20PDFs-emerald.svg?style=for-the-badge&logo=adobeacrobatreader)](https://huggingface.co/datasets/GSMS-B/indian-legal-knowledge-base-pdf)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-amber.svg?style=for-the-badge)](https://creativecommons.org/licenses/by/4.0/)
 [![Official Authority](https://img.shields.io/badge/Authority-Gazette%20of%20India%20%7C%20India%20Code-blue.svg?style=for-the-badge)](https://www.indiacode.nic.in/)
 [![Git LFS](https://img.shields.io/badge/Storage-Git%20LFS-red.svg?style=for-the-badge&logo=git-lfs)](https://huggingface.co/datasets/GSMS-B/indian-legal-knowledge-base-pdf)
 [![MCP Space](https://img.shields.io/badge/%F0%9F%A4%97%20Space-Indian%20Legal%20MCP-orange.svg?style=for-the-badge)](https://huggingface.co/spaces/GSMS-B/indian-legal-mcp)
+
+[![Kaggle PDF](https://img.shields.io/badge/Kaggle-PDF%20Corpus-20BEFF.svg?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/datasets/gsmsb06/indian-legal-knowledge-base-pdf)
+[![Kaggle JSON](https://img.shields.io/badge/Kaggle-JSON%20Corpus-20BEFF.svg?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/datasets/gsmsb06/indian-legal-knowledge-base-json)
 
 <br>
 
@@ -63,7 +66,10 @@ task_categories:
 ---
 
 > ### 🔗 Ecosystem Navigation
-> - ⚖️ **Companion Structured JSON Dataset:** For normalized, chaptered JSON provisions and concordance tables, visit **[Indian Legal Knowledge Base (JSON Corpus)](https://huggingface.co/datasets/GSMS-B/indian-legal-knowledge-base-json)**.
+> - 🤗 **Hugging Face (PDF Corpus):** **[GSMS-B/indian-legal-knowledge-base-pdf](https://huggingface.co/datasets/GSMS-B/indian-legal-knowledge-base-pdf)**
+> - 📊 **Kaggle (PDF Corpus):** **[gsmsb06/indian-legal-knowledge-base-pdf](https://www.kaggle.com/datasets/gsmsb06/indian-legal-knowledge-base-pdf)**
+> - 🐙 **GitHub Mirrors:** **[PDF Repo](https://github.com/GSMS-B/indian-legal-knowledge-base-pdf)** | **[JSON Repo](https://github.com/GSMS-B/indian-legal-knowledge-base-json)**
+> - ⚖️ **Companion Structured JSON Dataset (150 Acts, 14,083 Sections):** **[Hugging Face](https://huggingface.co/datasets/GSMS-B/indian-legal-knowledge-base-json)** | **[Kaggle](https://www.kaggle.com/datasets/gsmsb06/indian-legal-knowledge-base-json)**
 > - ⚡ **Live Model Context Protocol (MCP) Server:** Connect this corpus directly to Claude, ChatGPT, Cursor, or any agentic system using the **[Indian Legal MCP Server](https://huggingface.co/spaces/GSMS-B/indian-legal-mcp)**.
 
 ---
@@ -75,11 +81,13 @@ The **Indian Legal Knowledge Base (Official Source PDFs)** contains unmodified, 
 - **India Code Digital Repository**: The official legislative repository maintained by the Legislative Department, Ministry of Law and Justice.
 - **Parliamentary Act Publications**: Certified Acts of Parliament.
 
+> **Source Note:** **146** of the 149 PDFs (the Constitution of India, `MVA`, `NIA`, all 48 Acts from 2020–2026, and the remaining modern central statutes) are official **India Code** (`indiacode.nic.in`) / **Gazette of India** publications. The **3 repealed colonial criminal codes** (`IPC`, `CRPC`, and `IEA`) are **publicly available consolidated web copies** (not downloaded directly from India Code).
+
 This dataset is designed for OCR benchmarks, Document Layout Analysis, Vision-Language Model (VLM) document parsing, and high-fidelity evidentiary verification.
 
 ---
 
-## 📚 Complete Catalogue of Source PDFs (96 Enactments)
+## 📚 Complete Catalogue of Source PDFs — Core 96 Enactments (+ 5 Legacy & 48 New Below)
 
 | Domain | PDF Filename | Act Code | Official Statute Name | Year | Source / Authority |
 |---|---|:---:|---|:---:|---|
@@ -182,7 +190,74 @@ This dataset is designed for OCR benchmarks, Document Layout Analysis, Vision-La
 
 ---
 
-## 🏛️ Domain Distribution Summary (96 Source PDFs)
+## 🏛️ Additional Legacy & Amended Enactments — 5 Source PDFs
+
+| PDF Filename | Act Code | Official Statute Name | Year | Source / Authority |
+|---|:---:|---|:---:|---|
+| <code>indian_penal_code_1860.pdf</code> | `IPC` | Indian Penal Code, 1860 *(Repealed)* | 1860 | Publicly available consolidated web PDF *(not directly from India Code; pre-Aug 2018 text)* |
+| <code>code_of_criminal_procedure_1973.pdf</code> | `CRPC` | Code of Criminal Procedure, 1973 *(Repealed)* | 1973 | Publicly available consolidated web PDF *(not directly from India Code)* |
+| <code>indian_evidence_act_1872.pdf</code> | `IEA` | Indian Evidence Act, 1872 *(Repealed)* | 1872 | Publicly available consolidated web PDF *(not directly from India Code)* |
+| <code>motor_vehicles_act_1988.pdf</code> | `MVA` | Motor Vehicles Act, 1988 | 1988 | Official India Code (15 August 2026 edition) |
+| <code>negotiable_instruments_act_1881.pdf</code> | `NIA` | Negotiable Instruments Act, 1881 | 1881 | Official India Code |
+
+---
+
+## 🆕 Newly Added Central Acts (2020–2026) — 48 Official India Code PDFs (v3.2.0)
+
+| PDF Filename | Act Code | Official Statute Name | Year | Source / Authority |
+|---|:---:|---|:---:|---|
+| <code>bankers_books_evidence_act_2026.pdf</code> | `BBEA_2026` | Bankers' Books Evidence Act | 2026 | Official India Code (`indiacode.nic.in`) |
+| <code>central_armed_police_forces_general_administration_act_2026.pdf</code> | `CAPF_GA_2026` | Central Armed Police Forces (General Administration) Act | 2026 | Official India Code (`indiacode.nic.in`) |
+| <code>delimitation_act_2026.pdf</code> | `DELIMITATION_2026` | Delimitation Act | 2026 | Official India Code (`indiacode.nic.in`) |
+| <code>kerala_alteration_of_name_act_2026.pdf</code> | `KERALA_NAME_2026` | Kerala (Alteration of Name) Act | 2026 | Official India Code (`indiacode.nic.in`) |
+| <code>tribunals_reforms_act_2026.pdf</code> | `TRIB_REFORMS_2026` | Tribunals Reforms Act | 2026 | Official India Code (`indiacode.nic.in`) |
+| <code>bills_of_lading_act_2025.pdf</code> | `BILLS_LADING_2025` | Bills of Lading Act | 2025 | Official India Code (`indiacode.nic.in`) |
+| <code>boilers_act_2025.pdf</code> | `BOILERS_2025` | Boilers Act | 2025 | Official India Code (`indiacode.nic.in`) |
+| <code>carriage_of_goods_by_sea_act_2025.pdf</code> | `COGSA_2025` | Carriage of Goods by Sea Act | 2025 | Official India Code (`indiacode.nic.in`) |
+| <code>coastal_shipping_act_2025.pdf</code> | `COASTAL_SHIP_2025` | Coastal Shipping Act | 2025 | Official India Code (`indiacode.nic.in`) |
+| <code>health_security_se_national_security_cess_act_2025.pdf</code> | `HSNSC_CESS_2025` | Health Security Se National Security Cess Act | 2025 | Official India Code (`indiacode.nic.in`) |
+| <code>immigration_and_foreigners_act_2025.pdf</code> | `IMMIGRATION_2025` | Immigration and Foreigners Act | 2025 | Official India Code (`indiacode.nic.in`) |
+| <code>indian_ports_act_2025.pdf</code> | `PORTS_2025` | Indian Ports Act | 2025 | Official India Code (`indiacode.nic.in`) |
+| <code>merchant_shipping_act_2025.pdf</code> | `MSA_2025` | Merchant Shipping Act | 2025 | Official India Code (`indiacode.nic.in`) |
+| <code>mussalman_wakf_repeal_act_2025.pdf</code> | `WAKF_REPEAL_2025` | Mussalman Wakf (Repeal) Act | 2025 | Official India Code (`indiacode.nic.in`) |
+| <code>national_sports_governance_act_2025.pdf</code> | `NSG_2025` | National Sports Governance Act | 2025 | Official India Code (`indiacode.nic.in`) |
+| <code>promotion_and_regulation_of_online_gaming_act_2025.pdf</code> | `ONLINE_GAMING_2025` | Promotion and Regulation of Online Gaming Act | 2025 | Official India Code (`indiacode.nic.in`) |
+| <code>protection_of_interests_in_aircraft_objects_act_2025.pdf</code> | `AIRCRAFT_OBJ_2025` | Protection of Interests in Aircraft Objects Act | 2025 | Official India Code (`indiacode.nic.in`) |
+| <code>readjustment_of_representation_of_scheduled_tribes_goa_act_2025.pdf</code> | `GOA_ST_2025` | Readjustment of Representation of Scheduled Tribes in Assembly Constituencies of the State of Goa Act | 2025 | Official India Code (`indiacode.nic.in`) |
+| <code>repealing_and_amending_act_2025.pdf</code> | `RAA_2025` | Repealing and Amending Act | 2025 | Official India Code (`indiacode.nic.in`) |
+| <code>tribhuvan_sahkari_university_act_2025.pdf</code> | `TRIBHUVAN_UNI_2025` | Tribhuvan Sahkari University Act | 2025 | Official India Code (`indiacode.nic.in`) |
+| <code>viksit_bharat_guarantee_for_rozgar_and_ajeevika_mission_gramin_act_2025.pdf</code> | `VBG_RAMG_2025` | Viksit Bharat—Guarantee for Rozgar And Ajeevika Mission (Gramin): VB—G RAM G Act | 2025 | Official India Code (`indiacode.nic.in`) |
+| <code>bharatiya_vayuyan_adhiniyam_2024.pdf</code> | `BVA_2024` | Bharatiya Vayuyan Adhiniyam | 2024 | Official India Code (`indiacode.nic.in`) |
+| <code>public_examinations_prevention_of_unfair_means_act_2024.pdf</code> | `PUB_EXAM_2024` | Public Examinations (Prevention of Unfair Means) Act | 2024 | Official India Code (`indiacode.nic.in`) |
+| <code>anusandhan_national_research_foundation_act_2023.pdf</code> | `ANRF_2023` | Anusandhan National Research Foundation Act | 2023 | Official India Code (`indiacode.nic.in`) |
+| <code>chief_election_commissioner_and_other_election_commissioners_act_2023.pdf</code> | `CEC_EC_2023` | Chief Election Commissioner and Other Election Commissioners (Appointment, Conditions of Service and Term of Office) Act | 2023 | Official India Code (`indiacode.nic.in`) |
+| <code>inter_services_organisations_command_control_and_discipline_act_2023.pdf</code> | `ISO_2023` | Inter-Services Organisations (Command, Control and Discipline) Act | 2023 | Official India Code (`indiacode.nic.in`) |
+| <code>mediation_act_2023.pdf</code> | `MEDIATION_2023` | Mediation Act | 2023 | Official India Code (`indiacode.nic.in`) |
+| <code>national_dental_commission_act_2023.pdf</code> | `NDC_2023` | National Dental Commission Act | 2023 | Official India Code (`indiacode.nic.in`) |
+| <code>national_nursing_and_midwifery_commission_act_2023.pdf</code> | `NNMC_2023` | National Nursing and Midwifery Commission Act | 2023 | Official India Code (`indiacode.nic.in`) |
+| <code>post_office_act_2023.pdf</code> | `POST_OFFICE_2023` | Post Office Act | 2023 | Official India Code (`indiacode.nic.in`) |
+| <code>press_and_registration_of_periodicals_act_2023.pdf</code> | `PRP_2023` | Press and Registration of Periodicals Act | 2023 | Official India Code (`indiacode.nic.in`) |
+| <code>provisional_collection_of_taxes_act_2023.pdf</code> | `PCT_2023` | Provisional Collection of Taxes Act | 2023 | Official India Code (`indiacode.nic.in`) |
+| <code>repealing_and_amending_act_2023.pdf</code> | `RAA_2023` | Repealing and Amending Act | 2023 | Official India Code (`indiacode.nic.in`) |
+| <code>criminal_procedure_identification_act_2022.pdf</code> | `CRPI_2022` | Criminal Procedure (Identification) Act | 2022 | Official India Code (`indiacode.nic.in`) |
+| <code>indian_antarctic_act_2022.pdf</code> | `ANTARCTIC_2022` | Indian Antarctic Act | 2022 | Official India Code (`indiacode.nic.in`) |
+| <code>maritime_anti_piracy_act_2022.pdf</code> | `MAP_2022` | Maritime Anti-Piracy Act | 2022 | Official India Code (`indiacode.nic.in`) |
+| <code>national_anti_doping_act_2022.pdf</code> | `NADA_2022` | National Anti-Doping Act | 2022 | Official India Code (`indiacode.nic.in`) |
+| <code>assisted_reproductive_technology_regulation_act_2021.pdf</code> | `ART_2021` | Assisted Reproductive Technology (Regulation) Act | 2021 | Official India Code (`indiacode.nic.in`) |
+| <code>commission_for_air_quality_management_ncr_act_2021.pdf</code> | `CAQM_2021` | Commission for Air Quality Management in National Capital Region and Adjoining Areas Act | 2021 | Official India Code (`indiacode.nic.in`) |
+| <code>dam_safety_act_2021.pdf</code> | `DAM_SAFETY_2021` | Dam Safety Act | 2021 | Official India Code (`indiacode.nic.in`) |
+| <code>farm_laws_repeal_act_2021.pdf</code> | `FARM_REPEAL_2021` | Farm Laws Repeal Act | 2021 | Official India Code (`indiacode.nic.in`) |
+| <code>inland_vessels_act_2021.pdf</code> | `INLAND_VESSELS_2021` | Inland Vessels Act | 2021 | Official India Code (`indiacode.nic.in`) |
+| <code>major_port_authorities_act_2021.pdf</code> | `MPA_2021` | Major Port Authorities Act | 2021 | Official India Code (`indiacode.nic.in`) |
+| <code>marine_aids_to_navigation_act_2021.pdf</code> | `MAN_2021` | Marine Aids to Navigation Act | 2021 | Official India Code (`indiacode.nic.in`) |
+| <code>national_bank_for_financing_infrastructure_and_development_act_2021.pdf</code> | `NABFID_2021` | National Bank for Financing Infrastructure and Development Act | 2021 | Official India Code (`indiacode.nic.in`) |
+| <code>national_commission_for_allied_and_healthcare_professions_act_2021.pdf</code> | `NCAHP_2021` | National Commission for Allied and Healthcare Professions Act | 2021 | Official India Code (`indiacode.nic.in`) |
+| <code>national_institutes_of_food_technology_entrepreneurship_and_management_act_2021.pdf</code> | `NIFTEM_2021` | National Institutes of Food Technology, Entrepreneurship and Management Act | 2021 | Official India Code (`indiacode.nic.in`) |
+| <code>surrogacy_regulation_act_2021.pdf</code> | `SURROGACY_2021` | Surrogacy (Regulation) Act | 2021 | Official India Code (`indiacode.nic.in`) |
+
+---
+
+## 🏛️ Domain Distribution Summary (149 Total Source PDFs)
 
 | Legal Domain | Total Source PDFs |
 |---|:---:|
@@ -199,7 +274,10 @@ This dataset is designed for OCR benchmarks, Document Layout Analysis, Vision-La
 | Public Health, Healthcare & Food Safety | 3 |
 | Social Protection, Education & Human Welfare | 6 |
 | Energy, Infrastructure & Public Utilities | 1 |
-| **Total Official Source PDFs** | **96** |
+| *Subtotal (Core 96 PDFs)* | *96* |
+| Additional Legacy & Amended PDFs (`IPC`, `CRPC`, `IEA`, `MVA`, `NIA`) | 5 |
+| Newly Added Central Acts (2020–2026) | 48 |
+| **Grand Total Source PDFs** | **149** |
 
 ---
 
@@ -214,10 +292,10 @@ Curated with dedication by **GSMS-B**.
 ```bibtex
 @dataset{indian_legal_source_pdfs_2026,
   author       = {GSMS-B},
-  title        = {Indian Legal Knowledge Base: Official Gazette and India Code Source PDFs (96 Enactments)},
+  title        = {Indian Legal Knowledge Base: Source PDFs (149 Enactments, v3.2.0)},
   year         = {2026},
   publisher    = {Hugging Face},
-  version      = {3.0.0},
+  version      = {3.2.0},
   url          = {https://huggingface.co/datasets/GSMS-B/indian-legal-knowledge-base-pdf}
 }
 ```
@@ -231,6 +309,7 @@ Curated with dedication by **GSMS-B**.
 **Built with dedication for Indian Legal AI Researchers, NLP Practitioners, and Legal Scholars Worldwide.**
 
 [![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-GSMS--B-orange.svg?style=for-the-badge)](https://huggingface.co/GSMS-B)
+[![Kaggle](https://img.shields.io/badge/Kaggle-gsmsb06-20BEFF.svg?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/gsmsb06)
 [![GitHub](https://img.shields.io/badge/GitHub-GSMS--B-181717.svg?style=for-the-badge&logo=github)](https://github.com/GSMS-B)
 [![Live MCP Server](https://img.shields.io/badge/Model%20Context%20Protocol-Indian%20Legal%20MCP-blue.svg?style=for-the-badge)](https://huggingface.co/spaces/GSMS-B/indian-legal-mcp)
 
